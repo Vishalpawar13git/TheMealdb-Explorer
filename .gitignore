@@ -1,0 +1,10 @@
+.metadata/
+frontend/node_modules/
+node_modules/
+target/
+build/
+dist/
+.classpath
+.project
+.settings/
+.idea/
