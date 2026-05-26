@@ -1,2 +1,2 @@
-# TheMealdb-Explorer
-A full-stack meal recipe explorer application built with Spring Boot and ReactJS featuring REST APIs, in-memory caching, meal search, categories, and random recipe discovery using TheMealDB API.
+# TheMealDB Explorer
+TheMealDB Explorer is a full-stack web application built using Spring Boot and ReactJS that allows users to search meals, browse categories, and discover random recipes using TheMealDB public API.
